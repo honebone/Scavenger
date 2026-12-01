@@ -30,8 +30,8 @@ public class PA_StEU_Miko_Fuma : PA_StatusEffect
         Enqueue_SearchTarget(ClearCD, miko);
     }
 
-    public override string GetAdditionalInfo()
-    {
-        return ClearCD.GetInfo();
-    }
+    //public override string GetAdditionalInfo()
+    //{
+    //    return ClearCD.GetInfo();
+    //}
 }

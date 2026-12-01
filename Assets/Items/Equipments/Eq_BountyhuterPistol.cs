@@ -6,7 +6,7 @@ public class Eq_BountyhuterPistol : PA_Equipment
 {
     [SerializeField] Action.ActionStatus actionStatus;
     [SerializeField] CharactersManager.SearchCharaCondition condition;
-    [SerializeField] int maxCount;
+    //[SerializeField] int maxCount;
     [SerializeField] int ATKPerCOunt;
     int count;
 
@@ -14,12 +14,15 @@ public class Eq_BountyhuterPistol : PA_Equipment
     {
         for (int i = 0; i < focusParamsList.Count; i++)
         {
-            if (count < maxCount)
-            {
-                count++;
-                Log($"カウント+1 ({count})");
-                character.AddATK(0, ATKPerCOunt);
-            }
+            //if (count < maxCount)
+            //{
+            //    count++;
+            //    Log($"カウント+1 ({count})");
+            //    character.AddATK(0, ATKPerCOunt);
+            //}
+            count++;
+            Log($"カウント+1 ({count})");
+            character.AddATK(0, ATKPerCOunt);
         }
     }
 
@@ -44,6 +47,6 @@ public class Eq_BountyhuterPistol : PA_Equipment
     }
     public override string GetCurrentStateInfo()
     {
-        return $"現在のカウント：{count}/{maxCount}";
+        return $"現在のカウント：{count}";
     }
 }

@@ -49,8 +49,8 @@ MonoBehaviour:
   noSimpleInfo: 0
   simpleInfo: "<color=#FF8B00><sprite name=CRIT><link=T_CRIT><u>CRIT</u></link></color>\u3092\u767A\u751F\u3055\u305B\u308B\u305F\u3073\u3001<color=#C30000><sprite
     name=ATK><link=T_ATK><u>ATK</u></link></color>\u304C\u5897\u52A0"
-  PAInfo_start: "<color=#FF8B00><sprite name=CRIT><link=T_CRIT><u>CRIT</u></link></color>\u30921\u56DE\u767A\u751F\u3055\u305B\u308B\u305F\u3073\u3001\u30AB\u30A6\u30F3\u30C8+1(\u6700\u59276)\n\n\u30AB\u30A6\u30F3\u30C81\u306B\u3064\u304D\u3001<color=#C30000><sprite
-    name=ATK><link=T_ATK><u>ATK</u></link></color>+7\uFF05"
+  PAInfo_start: "<color=#FF8B00><sprite name=CRIT><link=T_CRIT><u>CRIT</u></link></color>\u30921\u56DE\u767A\u751F\u3055\u305B\u308B\u305F\u3073\u3001\u30AB\u30A6\u30F3\u30C8+1(\u6700\u59278)\n\n\u30AB\u30A6\u30F3\u30C81\u306B\u3064\u304D\u3001<color=#C30000><sprite
+    name=ATK><link=T_ATK><u>ATK</u></link></color>+8\uFF05"
   skipGetInfo: 0
   PAInfo_end: 
   statMod:
@@ -75,15 +75,18 @@ MonoBehaviour:
     StEResists: []
     StEApplyBonus: []
     debuffChance: 0
+    debuffStacks: 0
+    buffStacks: 0
     moveRes: 0
     debuffRes: 0
+    minion: 0
   AMods: []
   PATags: 
   rune_initialCharge: 0
   equipmentStatus:
     itemData: {fileID: 11400000, guid: 035516961ed3a2f4cb5961137f7f5b4a, type: 2}
-  _ATKPerCount: 7
-  _maxCount: 6
+  _ATKPerCount: 8
+  _maxCount: 8
 --- !u!212 &3238141386940741765
 SpriteRenderer:
   m_ObjectHideFlags: 0

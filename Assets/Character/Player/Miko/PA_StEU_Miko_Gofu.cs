@@ -14,8 +14,13 @@ public class PA_StEU_Miko_Gofu : PA_StatusEffect
         Enqueue_SearchTarget(actionStatus,condition);
     }
 
-    public override string GetAdditionalInfo()
+    public override void OnDie(Character killer)
     {
-        return ClearCD.GetInfo();
+        Enqueue_SearchTarget(ClearCD, miko);
     }
+
+    //public override string GetAdditionalInfo()
+    //{
+    //    return ClearCD.GetInfo();
+    //}
 }

@@ -51,8 +51,8 @@ MonoBehaviour:
     name=ATK><link=T_ATK><u>ATK</u></link></color>\u304C\u5897\u52A0\r\n\r\n\u81EA\u8EAB\u306E\u30BF\u30FC\u30F3\u958B\u59CB\u6642\u3001<sprite
     name=focus>\u306E\u3042\u308B\u65751\u4F53\u306B<sprite name=ATK><color=#C30000>\u7269\u7406</color>\u653B\u6483\u3092\u3057\u3066\u3001\u5BFE\u8C61\u306E<sprite
     name=focus>\u3092\u6D88\u8CBB\u3059\u308B"
-  PAInfo_start: "<color=#DD6300><sprite name=focus><link=S_\u30D5\u30A9\u30FC\u30AB\u30B9><u>\u30D5\u30A9\u30FC\u30AB\u30B9</u></link></color>\u3092\u6D88\u8CBB\u3057\u305F\u56DE\u6570\u3092\u30AB\u30A6\u30F3\u30C8\u3059\u308B(\u6700\u592710)\n\u30AB\u30A6\u30F3\u30C81\u306B\u3064\u304D\u3001<color=#C30000><sprite
-    name=ATK><link=T_ATK><u>ATK</u></link></color>+10\uFF05"
+  PAInfo_start: "<color=#DD6300><sprite name=focus><link=S_\u30D5\u30A9\u30FC\u30AB\u30B9><u>\u30D5\u30A9\u30FC\u30AB\u30B9</u></link></color>\u3092\u6D88\u8CBB\u3057\u305F\u56DE\u6570\u3092\u30AB\u30A6\u30F3\u30C8\u3059\u308B\n\u30AB\u30A6\u30F3\u30C81\u306B\u3064\u304D\u3001<color=#C30000><sprite
+    name=ATK><link=T_ATK><u>ATK</u></link></color>+15\uFF05"
   skipGetInfo: 0
   PAInfo_end: 
   statMod:
@@ -77,8 +77,11 @@ MonoBehaviour:
     StEResists: []
     StEApplyBonus: []
     debuffChance: 0
+    debuffStacks: 0
+    buffStacks: 0
     moveRes: 0
     debuffRes: 0
+    minion: 0
   AMods: []
   PATags: 
   rune_initialCharge: 0
@@ -117,12 +120,16 @@ MonoBehaviour:
       StEExclude: []
       PE: []
       PEExclude: []
+      canEcho: 0
+      echoTargets: []
       HPPercent: 0
       HP_lessThan: 0
       HP_excludeEqual: 0
       neighbor: []
       sameColmn: 0
       sameRow: 0
+      sameChara: 0
+      excludeSelf: 0
     neigborPos: []
     ignoreMark: 0
     ignoreHide: 0
@@ -137,6 +144,7 @@ MonoBehaviour:
     decreaseHPPer_max: 0
     decreaseHP_ATK: {x: 0, y: 0}
     decreaseHP_INT: {x: 0, y: 0}
+    echoDoT: []
     attackInfo: 
     ATKMod_min: 80
     ATKMod_max: 120
@@ -191,6 +199,12 @@ MonoBehaviour:
       maxHP: 0
       ATK: 0
       INT: 0
+      maxHP_mul_TH: 0
+      maxHP_mul: 0
+      ATK_mul_TH: 0
+      ATK_mul: 0
+      INT_mul_TH: 0
+      INT_mul: 0
       CRITC_TH: 0
       CRITC: 0
       CRITD_TH: 0
@@ -220,6 +234,7 @@ MonoBehaviour:
     debuffChanceMod: 0
     removeStEs_additional: []
     summonStatusMods: []
+    exInherits: []
     actionOwner: {fileID: 0}
     source: {fileID: 0}
     targetCount: 0
@@ -245,14 +260,17 @@ MonoBehaviour:
     StEExclude: []
     PE: []
     PEExclude: []
+    canEcho: 0
+    echoTargets: []
     HPPercent: 0
     HP_lessThan: 0
     HP_excludeEqual: 0
     neighbor: []
     sameColmn: 0
     sameRow: 0
-  maxCount: 10
-  ATKPerCOunt: 10
+    sameChara: 0
+    excludeSelf: 0
+  ATKPerCOunt: 15
 --- !u!212 &3238141386940741765
 SpriteRenderer:
   m_ObjectHideFlags: 0

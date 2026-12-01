@@ -279,7 +279,7 @@ public class Ability : MonoBehaviour
         bool atProperPos = false;
         bool hasProperTarget = true;
         bool properCondition = false;
-        bool CD = status.cooldown == 0 || (status.cooldown == 1 && allowCD1);
+        bool CD = status.cooldown <= 0 || (status.cooldown == 1 && allowCD1);
         Character.CharacterStatus ownerStatus = character.CharaStatus();
         int column = ownerStatus.position.GetColumn();
         if (status.availableFront && column == 0) { atProperPos = true; }

@@ -51,7 +51,7 @@ MonoBehaviour:
     name=INT><link=T_INT><u>INT</u></link></color>\u304C\u5897\u52A0\n\u5531\u3048\u305F\u56DE\u6570\u304C\u4E00\u5B9A\u6570\u306B\u9054\u3059\u308B\u3068\u3001\u8FFD\u52A0\u3067<color=#256CC8><sprite
     name=INT><link=T_INT><u>INT</u></link></color>\u306E<color=#FFBF69>\u57FA\u790E\u5024</color>\u304C\u5897\u52A0"
   PAInfo_start: "<link=U_\u9B54\u8853><u>[\u9B54\u8853]</u></link>\u3092\u5531\u3048\u305F\u56DE\u6570\u3092\u30AB\u30A6\u30F3\u30C8\n\u30AB\u30A6\u30F3\u30C81\u306B\u3064\u304D\u3001<color=#256CC8><sprite
-    name=INT><link=T_INT><u>INT</u></link></color>+8\uFF05\n(\u6700\u592720\u30AB\u30A6\u30F3\u30C8)\n\n\u30AB\u30A6\u30F3\u30C8\u304C\u6700\u5927\u306B\u306A\u308B\u3068\u3001<color=#256CC8><sprite
+    name=INT><link=T_INT><u>INT</u></link></color>+6\uFF05\n(\u6700\u592725\u30AB\u30A6\u30F3\u30C8)\n\n\u30AB\u30A6\u30F3\u30C8\u304C\u6700\u5927\u306B\u306A\u308B\u3068\u3001<color=#256CC8><sprite
     name=INT><link=T_INT><u>INT</u></link></color>\u306E<color=#FFBF69>\u57FA\u790E\u5024</color>\u304C\u3001\u73FE\u5728\u5024\u306E50\uFF05\u5897\u52A0"
   skipGetInfo: 0
   PAInfo_end: 
@@ -77,15 +77,18 @@ MonoBehaviour:
     StEResists: []
     StEApplyBonus: []
     debuffChance: 0
+    debuffStacks: 0
+    buffStacks: 0
     moveRes: 0
     debuffRes: 0
+    minion: 0
   AMods: []
   PATags: 
+  rune_initialCharge: 0
   equipmentStatus:
     itemData: {fileID: 11400000, guid: 1ad39f71ca350a641a5f4da23fd6d501, type: 2}
-    equipmentInfo: 
-  INT: 8
-  maxCount: 20
+  INT: 6
+  maxCount: 25
   INT_base_mul: 50
 --- !u!212 &3238141386940741765
 SpriteRenderer:

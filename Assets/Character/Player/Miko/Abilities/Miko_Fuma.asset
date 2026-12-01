@@ -70,7 +70,7 @@ MonoBehaviour:
     conditionInfo: 
     targetInfo: "<color=#FFFFFF><color=#C900FF><sprite name=debuff><link=S_\u5C01\u9B54\u306E\u672D><u>\u5C01\u9B54\u306E\u672D</u></link></color>\u306E\u306A\u3044\u65751\u4F53"
     AModInfo: 
-    actionInfo: 
+    actionInfo: "<color=#C900FF><sprite name=debuff><link=S_\u5C01\u9B54\u306E\u672D><u>\u5C01\u9B54\u306E\u672D</u></link></color>\u3092\u6301\u3064\u30AD\u30E3\u30E9\u304C\u6B7B\u4EA1\u3057\u305F\u3068\u304D\u3001\u3053\u306E\u30A2\u30D3\u30EA\u30C6\u30A3\u306E\u30AF\u30FC\u30EB\u30C0\u30A6\u30F3\u304C\u89E3\u6D88\u3055\u308C\u308B"
     sprite: {fileID: 0}
     SE: {fileID: 0}
     VE_OnTargets: {fileID: 0}

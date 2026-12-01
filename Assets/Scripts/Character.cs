@@ -1864,6 +1864,7 @@ public class Character : MonoBehaviour
                 else if (remainControll.value_CD != 0)//クールダウン増減
                 {
                     ability.cooldown += remainControll.value_CD;
+                    if(ability.cooldown < 0)ability.cooldown = 0;
 
                     SetDamageText($"{abilityName}のクールダウン+{remainControll.value_CD} ({ability.cooldown})", Color.white);
                     infoText.AddLogText($"{charaStatus.charaName}の{abilityName}のクールダウンが{ability.cooldown}になった");
