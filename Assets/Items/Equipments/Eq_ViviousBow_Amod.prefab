@@ -51,6 +51,7 @@ MonoBehaviour:
     exTurn: 0
     consumeFocus: 0
     decreaseHP: 0
+    echo: []
     ATKMod: 0
     INTMod: 0
     trueATKDMG: 0
@@ -82,8 +83,8 @@ MonoBehaviour:
     applySteParams:
     - applyStE: {fileID: 5164891664867224302, guid: e38dd904080a5ed438e05ceec214f142, type: 3}
       guaranteed: 0
-      applyChance: 50
-      stack: 1
+      applyChance: 100
+      stack: 2
       value: 0
       dontApplyBonus: 0
       refATK: 0
@@ -116,8 +117,34 @@ MonoBehaviour:
       StEResists: []
       StEApplyBonus: []
       debuffChance: 0
+      debuffStacks: 0
+      buffStacks: 0
       moveRes: 0
       debuffRes: 0
+      minion: 0
+    doesInherit: 0
+    inheritMod:
+      maxHP: 0
+      ATK: 0
+      INT: 0
+      maxHP_mul_TH: 0
+      maxHP_mul: 0
+      ATK_mul_TH: 0
+      ATK_mul: 0
+      INT_mul_TH: 0
+      INT_mul: 0
+      CRITC_TH: 0
+      CRITC: 0
+      CRITD_TH: 0
+      CRITD: 0
+      EVD_TH: 0
+      EVD: 0
+      ACC_TH: 0
+      ACC: 0
+      ACT_TH: 0
+      ACT: 0
+      GHeal_TH: 0
+      GHeal: 0
   onlyAlly: 0
   onlyEnemy: 1
   onlyAbility: 0

@@ -33,9 +33,9 @@ MonoBehaviour:
   boss: 0
   playable: 1
   variableSprites:
-  - {fileID: 2075382187472153549, guid: fcf2b52e258ca7e4d83e4c802e0015f8, type: 3}
+  - {fileID: 4503188562911679308, guid: bbd21e5982188174ebd5b16b508d0b03, type: 3}
   spriteOffset: {x: 0, y: 0}
-  spriteForUI: {fileID: 21300000, guid: 96bb526c35f617d4eb7784a7ae1187cf, type: 3}
+  spriteForUI: {fileID: -1829410758, guid: 387ac7ca456d2a64d9ccb34886bae1d2, type: 3}
   abilities:
   - {fileID: 11400000, guid: ed1808c9919ab334f8be3347b561b6ae, type: 2}
   - {fileID: 11400000, guid: 05f2486d68ae4ba4c839214b16717510, type: 2}

@@ -74,7 +74,7 @@ MonoBehaviour:
     AModInfo: 
     actionInfo: 
     sprite: {fileID: 0}
-    SE: {fileID: 0}
+    SE: {fileID: 8300000, guid: 62826af2644335540a51494a96b2d0de, type: 3}
     VE_OnTargets: {fileID: 4550799408295298728, guid: 25d4e48939c88e341ba0ddf993f02a1b, type: 3}
     VE_OnOwner: {fileID: 0}
     actionObject: {fileID: 0}

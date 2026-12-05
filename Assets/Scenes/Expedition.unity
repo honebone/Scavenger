@@ -18364,6 +18364,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 18c83acc5a74ac743b29b3da5c73e8e5, type: 2}
   - {fileID: 11400000, guid: 65a84385bc03fd9458d51f8dabb9e324, type: 2}
   - {fileID: 11400000, guid: 3c75a0ed634f2cc4eb28047c682daf37, type: 2}
+  - {fileID: 11400000, guid: 567288dd5b978cf4cb23b1745d1f4e9c, type: 2}
+  - {fileID: 11400000, guid: c060a7b99fee55c428ec3d9b1b33704b, type: 2}
   eqDataBase_excludeRandomPool:
   - {fileID: 11400000, guid: e50d41730f2fb0944af188bdc69c139a, type: 2}
   personalityDataBase_randPool:

@@ -74,7 +74,7 @@ MonoBehaviour:
     sprite: {fileID: 0}
     SE: {fileID: 8300000, guid: 17680db48fb5db846a2c10e5effdd764, type: 3}
     VE_OnTargets: {fileID: 8885251123404196513, guid: a5b7a639259c0f84ea363fa502c89cb1, type: 3}
-    VE_OnOwner: {fileID: 0}
+    VE_OnOwner: {fileID: 8885251123404196513, guid: a5b7a639259c0f84ea363fa502c89cb1, type: 3}
     actionObject: {fileID: 0}
     actionMods: []
     targetType: 1
@@ -228,7 +228,7 @@ MonoBehaviour:
     sprite: {fileID: 0}
     SE: {fileID: 0}
     VE_OnTargets: {fileID: 0}
-    VE_OnOwner: {fileID: 0}
+    VE_OnOwner: {fileID: 8885251123404196513, guid: a5b7a639259c0f84ea363fa502c89cb1, type: 3}
     actionObject: {fileID: 0}
     actionMods: []
     targetType: 3
