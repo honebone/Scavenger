@@ -1460,7 +1460,7 @@ public class Action : MonoBehaviour
                                 if (!appliedType.Contains(StEStaus.StEType)) { appliedType.Add(StEStaus.StEType); }
                                 onApplyStEParams.appliedParams.Add(StEParams);
 
-                               target.ApplyStE(StEParams, StEParams.stack, StEParams.value, actionOwner);
+                                StEParams.addedStacks = target.ApplyStE(StEParams, StEParams.stack, StEParams.value, actionOwner);
                             }
                             else
                             {

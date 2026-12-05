@@ -563,6 +563,13 @@ public class BattleManager : MonoBehaviour
             character.OnSomeoneDamaged(onDamageParams);
         }
     }
+    public void Trigger_OnSomeoneAttack(List<Action.OnAttackParams> onAttackParamsList)
+    {
+        foreach (Character character in charactersManager.GetExistingCharacters_All())
+        {
+            character.OnSomeoneAttack(onAttackParamsList);
+        }
+    }
     public  void Trigger_OnSomeoneDamage(List<Action.OnDamageParams> onDamageParamsList)
     {
         foreach (Character character in charactersManager.GetExistingCharacters_All())

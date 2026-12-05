@@ -19,7 +19,7 @@ public class P_Sniper : PA_Personality
         {
             if (p.applyStE == bullet)
             {
-                character.AddCRITD(CRITDPerBullet * p.stack);
+                character.AddCRITD(CRITDPerBullet * p.addedStacks);
                 count += p.stack;
                 Log($"{"CRIT".ToSpr_withName()}É_ÉÅÅ[ÉW+{CRITDPerBullet * p.stack}Åì");
             }

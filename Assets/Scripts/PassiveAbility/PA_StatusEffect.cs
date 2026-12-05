@@ -60,6 +60,8 @@ public class PA_StatusEffect : PassiveAbility
         public bool refTargetMaxHP;
         [Header("以下は代入される")]
         public int DMGPerTurn;
+        /// <summary>実際に付与されたスタック数</summary>
+        public int addedStacks;
         public string GetInfo(bool refCharaStatus = false, Character.CharacterStatus characterStatus = new Character.CharacterStatus())
         {
             string s = "";
@@ -200,7 +202,8 @@ public class PA_StatusEffect : PassiveAbility
         return "";
     }
 
-    public void AddStack(int stack, bool note = true)
+    /// <summary>スタック変化量を返す</summary>
+    public int AddStack(int stack, bool note = true)
     {
         int prevStack = StEStatus.stack;
         if (StEStatus.maxStack == 0)//最大スタック数が無制限なら
@@ -226,6 +229,7 @@ public class PA_StatusEffect : PassiveAbility
         {
             if (StEIcon) { StEIcon.SetStackText(StEStatus.stack); }
         }
+        return StEStatus.stack - prevStack;
     }
 
     /// <summary>addは負の数や最大スタック数を超えたりしない </summary>

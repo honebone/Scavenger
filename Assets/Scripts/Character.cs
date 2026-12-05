@@ -824,18 +824,21 @@ public class Character : MonoBehaviour
         //}
         //deletePAs.Clear();
     }
-    public void ApplyStE(PA_StatusEffect.StatusEffectParams StEParams, int finalStack, int finalValue, Character applyer)
+
+    /// <summary>付与したスタック数を返す</summary>
+    public int ApplyStE(PA_StatusEffect.StatusEffectParams StEParams, int finalStack, int finalValue, Character applyer)
     {
         bool alreadyExist = false;
         PA_StatusEffect StE = StEParams.applyStE.GetComponent<PA_StatusEffect>();
         PA_StatusEffect.StatusEffectStatus StEStatus = StE.GetStatusEffectStatus();
+        int added = 0;
         if (StEParams.applyStE.GetComponent<PA_StatusEffect>().GetStatusEffectStatus().merge)
         {
             foreach (PA_StatusEffect pa in new List<PA_StatusEffect>(PA_StE))
             {
                 if (pa.GetPAType() == 0 && pa.GetStatusEffectStatus().StEName == StE.GetStatusEffectStatus().StEName)//同種のStEがすでにあるならそのスタックを増加
                 {
-                    pa.AddStack(finalStack);
+                   added = pa.AddStack(finalStack);
 
                     //charaObj.SetDamageText(string.Format("+{0}", StEStatus.StEName), StEStatus.StEType.ToColor());//refvalueとmergeは共存しないので、ここでrefvalueのことを考える必要はない
                     infoText.AddLogText(string.Format("{0}は{1}を付与された", charaStatus.charaName, StE.GetPAName()));
@@ -853,7 +856,7 @@ public class Character : MonoBehaviour
 
             pa.Init_StE(finalStack, finalValue, StEParams.DMGPerTurn, charaObj.SetStEIcon().GetComponent<StEIcon>(), applyer, StEParams.applyStE);
             pa.Init(this, 0, infoText, StEParams.applyStE);
-
+            added = StEParams.stack;
             if (StEStatus.refValue)
             {
                 targetButton.SetDamageText(string.Format("+{0}{1}", StEStatus.StEName, finalValue), StEStatus.ToColor());
@@ -868,8 +871,7 @@ public class Character : MonoBehaviour
 
             soundManager.PlaySE(Definer.soundRef.ApplyStE[(int)pa.GetStatusEffectStatus().StEType]);
         }
-      
-        
+        return added;
     }
     public void RemoveStE(ActionData.RemoveStE removeStE)
     {
@@ -2298,6 +2300,7 @@ public class Character : MonoBehaviour
         {
             foreach (PassiveAbility passiveAbility in GetPassiveAbilities()) { passiveAbility.OnAttack(onAttackParamsList); }
             RemovePA_Execute();
+            battleManager.Trigger_OnSomeoneAttack(onAttackParamsList);
         }
     }
     public void OnDecreasedHP(int value)
@@ -2467,6 +2470,16 @@ public class Character : MonoBehaviour
             RemovePA_Execute();
         }
     }
+    /// <summary>攻撃時、命中したかに関わらず誘発</summary>
+    public void OnSomeoneAttack(List<Action.OnAttackParams> onAttackParamsList)
+    {
+        if (BattleManager.inBattle)
+        {
+            foreach (PassiveAbility passiveAbility in GetPassiveAbilities()) { passiveAbility.OnSomeoneAttack(onAttackParamsList); }
+            RemovePA_Execute();
+        }
+    }
+
     public void OnSomeoneDamage(List<Action.OnDamageParams> onDamageParamsList)
     {
         if (BattleManager.inBattle)

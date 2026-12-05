@@ -84,7 +84,7 @@ MonoBehaviour:
   PATags: 
   rune_initialCharge: 0
   personalityStatus:
-    personalityName: "\u30B7\u30E3\u30FC\u30D7\u30B7\u30E5\u30FC\u30BF\u30FC"
+    personalityName: "\u63F4\u8B77\u5C04\u6483"
     personalityType: 1
   bullet: {fileID: 5164891664867224302, guid: 6db3408ebf75fe841906e591f69537c4, type: 3}
   CRITDPerBullet: 3

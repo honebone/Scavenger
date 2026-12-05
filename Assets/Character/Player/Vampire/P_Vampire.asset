@@ -17,7 +17,7 @@ MonoBehaviour:
   charaName: "\u5438\u8840\u9B3C"
   introduction: "\u81EA\u8EAB\u306E<sprite name=HP><color=#87FF79>HP</color>\u3092\u72A0\u7272\u306B\u3057\u3064\u3064\u3001\u5F37\u529B\u306A\u30A2\u30D3\u30EA\u30C6\u30A3\u3092\u767A\u52D5\u3067\u304D\u308B\u30AD\u30E3\u30E9\n\n<sprite
     name=HP><color=#87FF79>HP</color>\u306E\u78BA\u4FDD\u624B\u6BB5\u3092\u5F97\u308B\u3053\u3068\u304C\u91CD\u8981\u3068\u306A\u308B"
-  difficulty: "\u4E2D"
+  difficulty: "\u9AD8"
   preferFront: 1
   preferMid: 0
   preferBack: 0
