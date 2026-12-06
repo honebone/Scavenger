@@ -7,6 +7,7 @@ public class StEU_Sniper_Bullet : PA_StatusEffect
 {
     [SerializeField] Action.ActionStatus actionStatus;
     [SerializeField] CharactersManager.SearchCharaCondition condition;
+    [SerializeField] CharactersManager.SearchCharaCondition randAttackTarget;
 
     public override void OnSomeoneAttack(List<Action.OnAttackParams> onAttackParamsList)
     {
@@ -15,9 +16,15 @@ public class StEU_Sniper_Bullet : PA_StatusEffect
         if (!onAttackParamsList[0].actionParams.actionStatus.abilityEffect) return;
 
         List<Character> pool = onAttackParamsList.Select(p => p.actionParams.target).Where(c => c.CheckAlive() && !c.IsObstacle()).ToList();
-        if (pool.Count == 0) return;
+        if (pool.Count > 0)
+        {
+            Enqueue(actionStatus, true, pool, 1);
+        }
+        else
+        {
+            Enqueue_SearchTarget(actionStatus, randAttackTarget, 1);
+        }
 
-        Enqueue(actionStatus, true, pool, 1);
         AddStack(-1);
     }
 

@@ -52,7 +52,7 @@ MonoBehaviour:
     consumeFocus: 0
     decreaseHP: 0
     echo: []
-    ATKMod: 80
+    ATKMod: 100
     INTMod: 0
     trueATKDMG: 0
     trueINTDMG: 0
@@ -64,7 +64,7 @@ MonoBehaviour:
     ATKDMG_divide_int: 0
     INTDMG_divide_int: 0
     ACCMod: 0
-    CRITCMod: 15
+    CRITCMod: 50
     CRITDMod: 0
     drain: 0
     ignoreShield: 0

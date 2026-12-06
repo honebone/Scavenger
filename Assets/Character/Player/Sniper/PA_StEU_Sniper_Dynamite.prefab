@@ -108,7 +108,7 @@ MonoBehaviour:
     actionInfo: "\u30FB\u72D9\u6483\u624B\u306E<color=#C30000><sprite name=ATK><link=T_ATK><u>ATK</u></link></color>\u306E<color=#FFBF69><i>{X}</i></color>\uFF05\u5206\u306E<sprite
       name=ATK><color=#C30000>\u7269\u7406</color><link=U_\u5206\u914D\u30C0\u30E1\u30FC\u30B8><u>\u5206\u914D\u30C0\u30E1\u30FC\u30B8</u></link>\u3092\u4E0E\u3048\u308B\n\n(\u3053\u306E\u80FD\u529B\u306F\u72D9\u6483\u624B\u304C\u767A\u52D5)"
     sprite: {fileID: 0}
-    SE: {fileID: 0}
+    SE: {fileID: 8300000, guid: 9190e80d59d64544b810992dc2c1b328, type: 3}
     VE_OnTargets: {fileID: 5647168121093442190, guid: 1c1259acbd1d4cb4a898727097f570c6, type: 3}
     VE_OnOwner: {fileID: 0}
     actionObject: {fileID: 0}

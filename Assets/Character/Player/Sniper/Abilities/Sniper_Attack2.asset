@@ -71,13 +71,13 @@ MonoBehaviour:
   doesRegenRemain: 0
   regenRemainAmount: 0
   actionsStaus:
-  - actionName: "\u72D9\u6483"
+  - actionName: "\u72D9\u6483+"
     conditionInfo: 
     targetInfo: "\u65751\u4F53"
     AModInfo: 
     actionInfo: 
     sprite: {fileID: 0}
-    SE: {fileID: 0}
+    SE: {fileID: 8300000, guid: f00f61374982f5441928de47eee12dee, type: 3}
     VE_OnTargets: {fileID: 0}
     VE_OnOwner: {fileID: 0}
     actionObject: {fileID: 0}
@@ -131,8 +131,8 @@ MonoBehaviour:
     decreaseHP_INT: {x: 0, y: 0}
     echoDoT: []
     attackInfo: 
-    ATKMod_min: 60
-    ATKMod_max: 100
+    ATKMod_min: 40
+    ATKMod_max: 90
     INTMod_min: 0
     INTMod_max: 0
     ATKMod_divide: 0
@@ -225,7 +225,7 @@ MonoBehaviour:
     targetCount: 1
     actionTargets: []
     actionTargetsInt: 
-  - actionName: "\u72D9\u6483"
+  - actionName: "\u72D9\u6483+"
     conditionInfo: 
     targetInfo: "\u81EA\u8EAB"
     AModInfo: 

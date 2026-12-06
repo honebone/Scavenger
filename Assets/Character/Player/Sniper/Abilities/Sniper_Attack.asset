@@ -76,7 +76,7 @@ MonoBehaviour:
     AModInfo: 
     actionInfo: 
     sprite: {fileID: 0}
-    SE: {fileID: 0}
+    SE: {fileID: 8300000, guid: f00f61374982f5441928de47eee12dee, type: 3}
     VE_OnTargets: {fileID: 0}
     VE_OnOwner: {fileID: 0}
     actionObject: {fileID: 0}
@@ -130,8 +130,8 @@ MonoBehaviour:
     decreaseHP_INT: {x: 0, y: 0}
     echoDoT: []
     attackInfo: 
-    ATKMod_min: 50
-    ATKMod_max: 90
+    ATKMod_min: 30
+    ATKMod_max: 70
     INTMod_min: 0
     INTMod_max: 0
     ATKMod_divide: 0
