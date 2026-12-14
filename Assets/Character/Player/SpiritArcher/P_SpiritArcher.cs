@@ -16,17 +16,42 @@ public class P_SpiritArcher : PA_Personality
     [SerializeField] PA_StatusEffect.StatusEffectParams TrickParams;
     [SerializeField] CharactersManager.SearchCharaCondition condition;
 
-    public override void OnDamage(List<Action.OnDamageParams> onDamageParamsList)
+    //public override void OnDamage(List<Action.OnDamageParams> onDamageParamsList)
+    //{
+    //    List<GameObject> list = new List<GameObject>();
+    //    if (onDamageParamsList[0].ap.actionStatus.abilityEffect)
+    //    {
+    //        onDamageParamsList.ForEach(p =>
+    //        {
+    //            list.AddRange(p.ap.targetStEs_preResolve.Where(s => s.StEType == PA_StatusEffect.StatusEffectStatus.StatusEffectType.debuff).Select(s => s.StEPrefab));
+    //        });
+    //    }
+    //    list= list.Distinct().ToList();
+
+    //    Action.ActionStatus action = actionStatus;
+    //    PA_StatusEffect.StatusEffectParams status = StEParams;
+    //    status.stack = list.Count;
+    //    action.applySteParams = new List<PA_StatusEffect.StatusEffectParams>();
+    //    action.applySteParams.Add(status);
+
+    //    if(list.Count > 0)
+    //    {
+    //        Enqueue_Self(action);
+    //    }
+    //}
+
+    public override void OnAttack(List<Action.OnAttackParams> onAttackParamsList)
     {
+        if (onAttackParamsList == null || onAttackParamsList.Count == 0) return;
         List<GameObject> list = new List<GameObject>();
-        if (onDamageParamsList[0].ap.actionStatus.abilityEffect)
+        if (onAttackParamsList[0].actionParams.actionStatus.abilityEffect)
         {
-            onDamageParamsList.ForEach(p =>
+            onAttackParamsList.ForEach(p =>
             {
-                list.AddRange(p.ap.targetStEs_preResolve.Where(s => s.StEType == PA_StatusEffect.StatusEffectStatus.StatusEffectType.debuff).Select(s => s.StEPrefab));
+                list.AddRange(p.actionParams.targetStEs_preResolve.Where(s => s.StEType == PA_StatusEffect.StatusEffectStatus.StatusEffectType.debuff).Select(s => s.StEPrefab));
             });
         }
-        list= list.Distinct().ToList();
+        list = list.Distinct().ToList();
 
         Action.ActionStatus action = actionStatus;
         PA_StatusEffect.StatusEffectParams status = StEParams;
@@ -34,7 +59,7 @@ public class P_SpiritArcher : PA_Personality
         action.applySteParams = new List<PA_StatusEffect.StatusEffectParams>();
         action.applySteParams.Add(status);
 
-        if(list.Count > 0)
+        if (list.Count > 0)
         {
             Enqueue_Self(action);
         }
