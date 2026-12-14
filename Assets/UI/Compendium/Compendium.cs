@@ -19,7 +19,7 @@ public class Compendium : MonoBehaviour
 
     bool active;
 
-    enum Mode { Eq, PA, RaE}
+    enum Mode { Eq, PA, RaE }
     Mode mode = Mode.Eq;
 
     CPDElement current => elements[(int)mode];
@@ -46,7 +46,7 @@ public class Compendium : MonoBehaviour
 
     public void ToggleUI()
     {
-        if (active)  Close();
+        if (active) Close();
         else Open();
         SoundManager.instance.PlaySE_Select();
     }
@@ -69,14 +69,22 @@ public class Compendium : MonoBehaviour
 
     public void UnlockEq(ItemData unlock)
     {
-        eq.UnlockEq(unlock);
+        if (eq.UnlockEq(unlock)) GameManager.instance.SendScoreborad(2, TotalUnlocks().x);
         RefleshText();
+
     }
 
     public void UnlockPer(GameObject unlock)
     {
-        per.UnlockPer(unlock);
+        if (per.UnlockPer(unlock)) GameManager.instance.SendScoreborad(2, TotalUnlocks().x);
         RefleshText();
+    }
+
+    public Vector2Int TotalUnlocks()
+    {
+        Vector2Int unlocks = new Vector2Int();
+        elements.ForEach(e => unlocks += e.GetUnlocks());
+        return unlocks;
     }
 
     private void RefleshText()

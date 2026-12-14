@@ -28,8 +28,18 @@ public class StEU_Sniper_Bullet : PA_StatusEffect
         AddStack(-1);
     }
 
+    public override void OnAddStack(int add)
+    {
+        if (add < 0 && StEStatus.stack == 1) Log("ÅŒã‚Ì1”­");
+    }
+
     public override string GetAdditionalInfo()
     {
         return actionStatus.GetInfo();
+    }
+
+    public override string GetCurrentStateInfo()
+    {
+        return $"Žc‚è{StEStatus.stack}”­";
     }
 }

@@ -1458,9 +1458,9 @@ public class Action : MonoBehaviour
                             if (StEParams.guaranteed || (StEParams.applyChance - targetStatus.GetStERes(StEParams)).Dice())//é¿ç€Ç…ïtó^Ç∑ÇÈÇ©ÇÃíäëI====================================
                             {
                                 if (!appliedType.Contains(StEStaus.StEType)) { appliedType.Add(StEStaus.StEType); }
-                                onApplyStEParams.appliedParams.Add(StEParams);
-
                                 StEParams.addedStacks = target.ApplyStE(StEParams, StEParams.stack, StEParams.value, actionOwner);
+
+                                onApplyStEParams.appliedParams.Add(StEParams);
                             }
                             else
                             {

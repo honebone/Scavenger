@@ -22,18 +22,18 @@ public class CPD_Eq : CPDElement
         });
     }
 
-    public void UnlockEq(ItemData unlock)
+    public bool UnlockEq(ItemData unlock)
     {
         if (unlock.itemType != ItemData.ItemType.equipment)
         {
             InfoText.inst.AddWarningText("装備品でないアイテムの図鑑設定をしようとしています");
-            return;
+            return false;
         }
         int index = eqs.IndexOf(unlock);
         if (index == -1)
         {
             InfoText.inst.AddErrorText("図鑑に存在しないアイテム");
-            return;
+            return false;
         }
 
         if (unlockStates[index] == 0)
@@ -42,8 +42,9 @@ public class CPD_Eq : CPDElement
             unlockStates[index] = 1;
             eqButtons[index].Unlock();
 
-            GameManager.instance.SendScoreborad(2, unlockStates.Count(x => x != 0));
+            return true;
         }
 
+        return false;
     }
 }

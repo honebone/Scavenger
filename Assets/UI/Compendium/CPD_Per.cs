@@ -21,7 +21,7 @@ public class CPD_Per : CPDElement
         });
     }
 
-    public void UnlockPer(GameObject unlock)
+    public bool UnlockPer(GameObject unlock)
     {
         PA_Personality pa = unlock.GetComponent<PA_Personality>();
         string fileName = pa.fileName;
@@ -40,14 +40,12 @@ public class CPD_Per : CPDElement
             }
         }
 
-        if (index == -1) return;
+        if (index == -1) return false;
+        if (unlockStates[index] != 0) return false;
 
-        if (unlockStates[index] == 0)
-        {
-            GameManager.instance.SetSaveData($"unlock_{pa.fileName}", 1);
-            unlockStates[index] = 1;
-            perButtons[index].Unlock();
-        }
-
+        GameManager.instance.SetSaveData($"unlock_{pa.fileName}", 1);
+        unlockStates[index] = 1;
+        perButtons[index].Unlock();
+        return true;
     }
 }

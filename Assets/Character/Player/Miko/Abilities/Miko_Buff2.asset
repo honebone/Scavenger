@@ -67,7 +67,7 @@ MonoBehaviour:
   doesRegenRemain: 0
   regenRemainAmount: 0
   actionsStaus:
-  - actionName: "\u5FA1\u970A\u306E\u795D\u798F"
+  - actionName: "\u5FA1\u970A\u306E\u795D\u798F+"
     conditionInfo: 
     targetInfo: "<color=#FAED8A><sprite name=buff><link=S_\u8B77\u7B26><u>\u8B77\u7B26</u></link></color>\u306E\u3042\u308B\u5473\u65B9"
     AModInfo: 
@@ -98,6 +98,7 @@ MonoBehaviour:
       - StE: {fileID: 5164891664867224302, guid: f07cbc7edf1835e4a9928122f2ed0d61, type: 3}
         stack: 1
         stack_lessThan: 0
+        stack_equal: 0
       StE: []
       StEExclude: []
       PE: []
@@ -173,11 +174,12 @@ MonoBehaviour:
       guaranteed: 1
       applyChance: 0
       stack: 1
-      value: 50
+      value: 35
       dontApplyBonus: 0
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     - applyStE: {fileID: 1489497368108049143, guid: 38af075ef10d73c4eb80b1616604cc3d, type: 3}
       guaranteed: 1
       applyChance: 0
@@ -187,6 +189,7 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     - applyStE: {fileID: 1489497368108049143, guid: f83b5e29a8f9f314cb6511b9ebc4ada9, type: 3}
       guaranteed: 1
       applyChance: 0
@@ -196,6 +199,7 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     applyPEParams: []
     removeStE_buff: 0
     removeStE_debuff: 0

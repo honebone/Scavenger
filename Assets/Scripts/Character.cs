@@ -1770,7 +1770,7 @@ public class Character : MonoBehaviour
                 return;
             }
         }
-        if (set) { charaStatus.StEApplyBonus.Add(bonus); }
+        if (set) { charaStatus.StEApplyBonus.Add(new StEApplyBonus(bonus)); }
         else { infoText.AddErrorText("error"); }
     }
     public void AddDebuffChance(float value)

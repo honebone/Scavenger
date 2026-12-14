@@ -59,8 +59,8 @@ MonoBehaviour:
     sameChara: 0
     excludeSelf: 0
   freeAction: 1
-  cooldownOnBattleStart: 6
-  cooldownOnUse: 6
+  cooldownOnBattleStart: 8
+  cooldownOnUse: 8
   hasRemain: 0
   remainOnBattleStart: 0
   maxRemain: 0
@@ -98,6 +98,7 @@ MonoBehaviour:
       - StE: {fileID: 5164891664867224302, guid: f07cbc7edf1835e4a9928122f2ed0d61, type: 3}
         stack: 1
         stack_lessThan: 0
+        stack_equal: 0
       StE: []
       StEExclude: []
       PE: []
@@ -178,6 +179,7 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     applyPEParams: []
     removeStE_buff: 0
     removeStE_debuff: 0

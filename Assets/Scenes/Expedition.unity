@@ -414,7 +414,7 @@ MonoBehaviour:
   debug: 1
   skipDeployPhase: 0
   skipTutorial: 1
-  hardMode: 0
+  hardMode: 1
   autoset_playerLVL: 7
   autoset_enemyLVL: 8
   battleDebug: 0
@@ -486,7 +486,7 @@ MonoBehaviour:
     priceMul: 100
   tutorial: {fileID: 11400000, guid: e6d016f579affee41965bfe4b1312d91, type: 2}
   tutorialArea: {fileID: 11400000, guid: 3eda24bc0a9dfb545bc3bff4cedf06bb, type: 2}
-  personality: {fileID: 3170614222137734241, guid: 29a957ee1406ad2469e648a793072964, type: 3}
+  personality: {fileID: 3170614222137734241, guid: 826e3c0f8db1a4e47b875ffed3bdeea3, type: 3}
   debugPanel: {fileID: 1112393169}
   rel:
   - {x: -1, y: -1}
