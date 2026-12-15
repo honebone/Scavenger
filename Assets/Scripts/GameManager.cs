@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using unityroom.Api;
+using System.Linq;
 
 public class GameManager : MonoBehaviour
 {
@@ -33,21 +34,21 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    int coinCount;//2026/6月のスコアボード用
     /// <summary>
-    /// 1:累計取得コイン
-    /// 2:図鑑数
+    /// 1:図鑑数
+    /// 2:ハードクリア回数の最小値
     /// </summary>
     /// <param name="index"></param>
     /// <param name="score"></param>
     public void SendScoreborad(int index, float score)
     {
-        if (index == 1)
-        {
-            coinCount += score.ToInt();
-            UnityroomApiClient.Instance.SendScore(index, coinCount, ScoreboardWriteMode.HighScoreDesc);
-        }
-        else if (index == 2) { UnityroomApiClient.Instance.SendScore(index, score, ScoreboardWriteMode.HighScoreDesc); }
+        UnityroomApiClient.Instance.SendScore(index, score, ScoreboardWriteMode.HighScoreDesc);
+    }
+
+    public void CheckClearCount()
+    {
+        List<int> counts = Definer.inst.cp.playerDataBase.Select(d => SaveDataManager.Instance.GetClearCount(d, Difficulty.hard)).ToList();
+        SendScoreborad(2, counts.Min());
     }
 
     // 更新が必要かどうかのフラグ
@@ -77,8 +78,10 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    public Difficulty Difficulty;
     public GameParams SetDifficulty(Difficulty difficulty)
     {
+        Difficulty = difficulty;
         gameParams = gps[(int)difficulty];
 
         return gps[(int)difficulty];
@@ -92,8 +95,6 @@ public class GameManager : MonoBehaviour
     //=================================[title→expedition]=============================================
     public void  GoToExpeditionScene(bool tutorial)
     {
-        coinCount = 0;
-
         doTutorial = tutorial;
 
         SceneManager.LoadScene("Expedition");

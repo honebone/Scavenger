@@ -40,12 +40,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: de8aa36c46d18704995a7f85e2f9a600, type: 2}
   - {fileID: 11400000, guid: 745b4583f6aa62a4b9e50167c744374e, type: 2}
   - {fileID: 11400000, guid: 5afb68b07fe5dd443b61279761d3ac52, type: 2}
-  - {fileID: 11400000, guid: ffd4dd574c554114fb04272ed57a6a1f, type: 2}
+  - {fileID: 11400000, guid: bb3a52de203b0c44b9875b97d0b01102, type: 2}
   - {fileID: 11400000, guid: 2ef77944a9a51cd438733e94c427c2ff, type: 2}
   - {fileID: 11400000, guid: 8b060f204d3175b4b85e6f15b0c68a51, type: 2}
   - {fileID: 11400000, guid: a1831a4cdc1dd8446b34116f0ea1ddc8, type: 2}
   passiveAbilities:
   - {fileID: 48401600954793022, guid: e48d7ff49494fac4fba9fc6d4de9f283, type: 3}
+  PA_hard: []
   actionMods:
   - {fileID: 7922638166886946676, guid: 879d6a1b04e3fc94688562d265d32002, type: 3}
   corpse: {fileID: 0}

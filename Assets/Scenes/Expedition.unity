@@ -411,10 +411,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 851ea1a2dea64f74b8f98159f05054e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  debug: 1
+  debug: 0
   skipDeployPhase: 0
-  skipTutorial: 1
-  hardMode: 1
+  skipTutorial: 0
+  hardMode: 0
   autoset_playerLVL: 7
   autoset_enemyLVL: 8
   battleDebug: 0
@@ -433,7 +433,7 @@ MonoBehaviour:
     centerFront: {fileID: 0}
     lowerFront: {fileID: 0}
     dontShuffleMid: 1
-    upperMid: {fileID: 11400000, guid: 328db8c7d7f906a43981ed8a981f5c8c, type: 2}
+    upperMid: {fileID: 11400000, guid: fd3770c1ad0b7f04a8570a1a0abcc576, type: 2}
     centerMid: {fileID: 11400000, guid: d1e20ca724924ab4d953c549b25bb7ab, type: 2}
     lowerMid: {fileID: 0}
     dontShuffleBack: 1
@@ -18366,6 +18366,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 3c75a0ed634f2cc4eb28047c682daf37, type: 2}
   - {fileID: 11400000, guid: 567288dd5b978cf4cb23b1745d1f4e9c, type: 2}
   - {fileID: 11400000, guid: c060a7b99fee55c428ec3d9b1b33704b, type: 2}
+  - {fileID: 11400000, guid: abf990b38658b2a448132a041a437765, type: 2}
   eqDataBase_excludeRandomPool:
   - {fileID: 11400000, guid: e50d41730f2fb0944af188bdc69c139a, type: 2}
   personalityDataBase_randPool:

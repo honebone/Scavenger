@@ -278,7 +278,6 @@ public class Inventory : MonoBehaviour
         }
         coins += amount;
 
-        if (!ExpeditionManager.inst.endlessMode) GameManager.instance.SendScoreborad(1, amount);
     }
     public void RemoveCoin(int amount, bool note=true)
     {

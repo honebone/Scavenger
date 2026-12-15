@@ -69,14 +69,14 @@ public class Compendium : MonoBehaviour
 
     public void UnlockEq(ItemData unlock)
     {
-        if (eq.UnlockEq(unlock)) GameManager.instance.SendScoreborad(2, TotalUnlocks().x);
+        if (eq.UnlockEq(unlock)) GameManager.instance.SendScoreborad(1, TotalUnlocks().x);
         RefleshText();
 
     }
 
     public void UnlockPer(GameObject unlock)
     {
-        if (per.UnlockPer(unlock)) GameManager.instance.SendScoreborad(2, TotalUnlocks().x);
+        if (per.UnlockPer(unlock)) GameManager.instance.SendScoreborad(1, TotalUnlocks().x);
         RefleshText();
     }
 

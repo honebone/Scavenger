@@ -6,7 +6,8 @@ using UnityEngine;
 using UnityEngine.TextCore.Text;
 using UnityEngine.UIElements;
 using static LVLUpManager;
-using static Unity.Burst.Intrinsics.X86;
+
+public enum StatType { maxHP, HP, ATK, INT, CRITC, CRITD, EVD, ACC }
 
 public class Character : MonoBehaviour
 {
@@ -354,6 +355,22 @@ public class Character : MonoBehaviour
         public bool Obstacle() { return characterTags.Contains(CharacterData.CharacterTag.obstacle); }
 
         public bool IsMaxLVL() { return level > GameManager.gameParams.EXP_reqs.Count; }
+
+        public float GetStatValue(StatType statType)
+        {
+            return statType switch
+            {
+                StatType.maxHP => maxHP,
+                StatType.HP => HP,
+                StatType.ATK => ATK,
+                StatType.INT => INT,
+                StatType.CRITC => CRITC,
+                StatType.CRITD => CRITD,
+                StatType.EVD => EVD,
+                StatType.ACC => ACC,
+                _ => 0
+            };
+        }
     }
     [System.Serializable]
     public struct CharaStatusMod
