@@ -9,6 +9,8 @@ public class Deploy_CharaButton : MonoBehaviour
 {
     //[SerializeField] TextMeshProUGUI charaNameText;
     [SerializeField] Image charaImage;
+    [SerializeField] Image medal;
+    [SerializeField] List<Sprite> medalSprites;
 
 
     InfoText infoText;
@@ -16,16 +18,29 @@ public class Deploy_CharaButton : MonoBehaviour
     MouseOverUI mouseOver;
 
     Character.CharacterStatus charaStatus;
+
+    int clearCount_normal;
+    int clearCount_hard;
     public void Init(Character.CharacterStatus status,InfoText it,DeployCharacterManager dc,MouseOverUI mo)
     {
         charaStatus = status;
         infoText = it;
         deployCharacterManager = dc;
         mouseOver = mo;
-        //scroll = s;
-
-        //charaNameText.text = charaStatus.charaName;
         charaImage.sprite = charaStatus.spriteForUI;
+
+        clearCount_normal = SaveDataManager.Instance.GetClearCount(status.characterData, Difficulty.normal);
+        clearCount_hard = SaveDataManager.Instance.GetClearCount(status.characterData, Difficulty.hard);
+        if (clearCount_hard > 0)
+        {
+            medal.enabled = true;
+            medal.sprite = medalSprites[1];
+        }
+        else if (clearCount_normal > 0)
+        {
+            medal.enabled = true;
+            medal.sprite = medalSprites[0];
+        }
     }
     public void Anim()
     {
@@ -68,6 +83,8 @@ public class Deploy_CharaButton : MonoBehaviour
         info += string.Format("使用難易度：{0}\n", charaStatus.characterData.difficulty);
         info += $"得意な列：{charaStatus.characterData.GetPreferedPos()}列\n\n";
         info += string.Format("\"{0}\"\n\n", charaStatus.characterData.introduction).ColorStr(Definer.colorRef.emphasize);
+        info += $"クリア回数(ノーマル)：{(clearCount_normal == 0 ? "未クリア".ColorStr(Color.grey) : $"{clearCount_normal}回")}\n".ColorStr(Definer.colorRef.emphasize);
+        info += $"クリア回数(ハード)：{(clearCount_hard == 0 ? "未クリア".ColorStr(Color.grey) : $"{clearCount_hard}回")}".ColorStr(Definer.colorRef.emphasize);
 
         mouseOver.SetUI(info, true);
     }

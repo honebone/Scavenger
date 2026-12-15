@@ -15,7 +15,7 @@ MonoBehaviour:
   abilityName: "\u786C\u5316"
   lockedDefault: 0
   upgradeInfo: 
-  upgradeAbility: {fileID: 11400000, guid: 6068b57c0f974fd4b80192a7e5d5870f, type: 2}
+  upgradeAbility: {fileID: 0}
   noSimpleInfo: 0
   simpleInfo: 
   abilityManager: {fileID: 0}
@@ -63,6 +63,8 @@ MonoBehaviour:
   hasRemain: 0
   remainOnBattleStart: 0
   maxRemain: 0
+  doesRegenRemain: 0
+  regenRemainAmount: 0
   actionsStaus:
   - actionName: "\u786C\u5316"
     conditionInfo: 
@@ -172,6 +174,7 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     - applyStE: {fileID: 6086145301006173142, guid: 10b61f9200dc2e044982c0bd8d11dc99, type: 3}
       guaranteed: 1
       applyChance: 0
@@ -181,6 +184,7 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     applyPEParams: []
     removeStE_buff: 0
     removeStE_debuff: 0

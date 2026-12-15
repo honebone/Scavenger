@@ -56,12 +56,15 @@ MonoBehaviour:
     sameColmn: 0
     sameRow: 0
     sameChara: 0
+    excludeSelf: 0
   freeAction: 0
   cooldownOnBattleStart: 6
   cooldownOnUse: 6
   hasRemain: 0
   remainOnBattleStart: 0
   maxRemain: 0
+  doesRegenRemain: 0
+  regenRemainAmount: 0
   actionsStaus:
   - actionName: "\u7121\u6570\u306E\u547B\u304D\u58F0"
     conditionInfo: 
@@ -105,6 +108,7 @@ MonoBehaviour:
       sameColmn: 0
       sameRow: 0
       sameChara: 0
+      excludeSelf: 0
     neigborPos: []
     ignoreMark: 0
     ignoreHide: 1
@@ -171,15 +175,17 @@ MonoBehaviour:
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     - applyStE: {fileID: 1489497368108049143, guid: 6aece8c23c9bf6343aa3d97d5b318487, type: 3}
       guaranteed: 1
       applyChance: 0
-      stack: 2
+      stack: 1
       value: 0
       dontApplyBonus: 0
       refATK: 0
       refTargetMaxHP: 0
       DMGPerTurn: 0
+      addedStacks: 0
     applyPEParams: []
     removeStE_buff: 0
     removeStE_debuff: 0

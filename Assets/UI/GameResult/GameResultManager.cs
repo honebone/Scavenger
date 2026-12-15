@@ -73,10 +73,14 @@ public class GameResultManager : MonoBehaviour
                 c.GetComponent<GameResult_Character>().Init(x, best);
             });
 
-            List<CharacterData> party = CharactersManager.inst.GetExistingCharactersStatus().Select(c => c.characterData).ToList();
-            SaveDataManager.Instance.GameClear(party, GameManager.instance.Difficulty);
-            if (GameManager.instance.Difficulty == Difficulty.hard) GameManager.instance.CheckClearCount();
-
+            if(mode == 1)
+            {
+                List<CharacterData> party = CharactersManager.inst.GetExistingCharactersStatus().Select(c => c.characterData).ToList();
+                SaveDataManager.Instance.GameClear(party, GameManager.instance.Difficulty);
+                SaveDataManager.Instance.Save();
+                if (GameManager.instance.Difficulty == Difficulty.hard) GameManager.instance.CheckClearCount();
+            }
+            
             closeButton.SetActive(mode == 0);
         }
     }

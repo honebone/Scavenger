@@ -74,11 +74,15 @@ MonoBehaviour:
     StEResists: []
     StEApplyBonus: []
     debuffChance: 0
+    debuffStacks: 0
+    buffStacks: 0
     moveRes: 0
     debuffRes: 0
+    minion: 0
   AMods:
   - {fileID: 5004828354720667698, guid: 4989a611ba7a3164699a1459b6731f51, type: 3}
   PATags: 
+  rune_initialCharge: 0
   personalityStatus:
     personalityName: "\u690D\u7269\u5B66\u8005"
     personalityType: 3
@@ -123,7 +127,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 04f7106c24b45984e956cb6be7a82416, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 515f7661e09151d47aef86d8b1ff1a36, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
