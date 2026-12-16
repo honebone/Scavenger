@@ -43,6 +43,7 @@ public class EqM_IceShard : Eq_Magic
     public override void Cast()
     {
         int targets = 1 + Mathf.FloorToInt((character.CharaStatus().CRITD - 50) / CRITDPerTargetCount);
+        targets = targets.Limit(maxTargetCount);
         if(Enqueue_SearchTarget(actionStatus, condition, targets)) character.OnCast(this);
         //if (castCount < maxCastCount)
         //{
@@ -67,6 +68,6 @@ public class EqM_IceShard : Eq_Magic
     public override string GetCurrentStateInfo()
     {
         //\n‰r¥‚µ‚½‰ñ”F{castCount}/{maxCastCount}(CRITƒ_ƒ[ƒW+{castCount * CRITDPerCast}“)
-        return $"Žc‚è‰r¥‰ñ”F{remain}/{maxRemain}\n‰r¥‚Ì‘ÎÛ”F{1 + Mathf.FloorToInt((character.CharaStatus().CRITD - 150) / CRITDPerTargetCount)}‘Ì";
+        return $"Žc‚è‰r¥‰ñ”F{remain}/{maxRemain}\n‰r¥‚Ì‘ÎÛ”F{1 + Mathf.FloorToInt((character.CharaStatus().CRITD - 50) / CRITDPerTargetCount)}‘Ì";
     }
 }

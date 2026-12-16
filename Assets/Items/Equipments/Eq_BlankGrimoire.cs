@@ -28,7 +28,7 @@ public class Eq_BlankGrimoire : PA_Equipment
     //}
     public override void OnRoundEnd()
     {
-        castList.ForEach(cast =>
+        new List<PassiveAbility>(castList).ForEach(cast =>
         {
             cast.Cast();
             cast.Cast();

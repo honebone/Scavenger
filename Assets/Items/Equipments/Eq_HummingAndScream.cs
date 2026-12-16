@@ -12,6 +12,11 @@ public class Eq_HummingAndScream : PA_Equipment
 
     bool scream;
     int count;
+
+    public override void OnBattleStart()
+    {
+        scream = false;
+    }
     public override void OnAttack(List<Action.OnAttackParams> onAttackParamsList)
     {
         if (onAttackParamsList[0].actionParams.actionStatus.abilityEffect)
