@@ -8,6 +8,8 @@ public class PA_StE_ReactiveArmor : PA_StatusEffect
 
     public override void OnDamaged(Action.OnDamageParams onDamageParams)
     {
+        if (!onDamageParams.ap.actionStatus.abilityEffect) return;
+
         if (onDamageParams.totalDMG > 0&& !character.CharaStatus().dead)
         {
             Action.ActionStatus action = actionStatus;

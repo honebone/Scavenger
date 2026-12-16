@@ -51,7 +51,7 @@ MonoBehaviour:
     coin: {x: 0, y: 0}
   lifetime: 0
   surviveFatalWounds: 0
-  maxHP: 17
+  maxHP: 16
   maxSAN: 0
   ATK: 8
   INT: 8
